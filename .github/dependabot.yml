@@ -8,16 +8,16 @@ updates:
   - package-ecosystem: "gitsubmodule"
     directory: "/"
     schedule:
-      interval: "monthly"
+      interval: "daily"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "monthly"
+      interval: "daily"
   - package-ecosystem: "maven"
     directories:
       - "/"
     schedule:
-      interval: "monthly"
+      interval: "daily"
     allow:
       - dependency-type: "all"
     open-pull-requests-limit: 5
