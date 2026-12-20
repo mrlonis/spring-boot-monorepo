@@ -41,11 +41,11 @@
     <jaxb-api.version>2.3.1</jaxb-api.version>
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
-    <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
-    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+    <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
+    <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
     <maven.compiler.source>${java.version}</maven.compiler.source>
     <maven.compiler.target>${java.version}</maven.compiler.target>
-    <nimbus-jose-jwt.version>10.11</nimbus-jose-jwt.version>
+    <nimbus-jose-jwt.version>10.11.1</nimbus-jose-jwt.version>
     <okhttp-bom.version>5.5.1</okhttp-bom.version>
     <org.bouncycastle.version>1.87</org.bouncycastle.version>
     <org.checkerframework.version>4.5.0</org.checkerframework.version>
